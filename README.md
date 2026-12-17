@@ -2,6 +2,8 @@
 
 A map quiz for the CSUN campus that I made with the Google Maps JavaScript API and jQuery.
 
+Live demo: https://brianfigueroa281.github.io/csun-map-quiz/
+
 The game asks you where 5 buildings are on campus. You double click the map where you think the building is. If you get it right the building shows up in a green box. If you get it wrong the right spot shows up in a red box. At the end it tells you how many you got right.
 
 ## Locations
