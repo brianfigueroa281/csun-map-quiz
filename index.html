@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSUN Map Quiz - Brian Figueroa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>CSUN Map Quiz</h1>
+    <p class="byline">Figueroa, Brian</p>
+  </header>
+
+  <main class="wrapper">
+
+    <!-- left side: questions, answers, timer and score -->
+    <section id="sidePanel">
+      <h2>Double click on the map where you think this is:</h2>
+
+      <div id="stats">
+        <span>Time: <strong id="timer">0.0</strong>s</span>
+        <span>Question <strong id="questionNum">1</strong> / 5</span>
+      </div>
+
+      <!-- each question and its result gets added in here -->
+      <div id="questionList"></div>
+
+      <!-- shows up after all 5 are done -->
+      <div id="finalScore"></div>
+
+      <div id="highScore">High Score: <span id="bestText">none yet</span></div>
+
+      <button id="playAgain">Play Again</button>
+    </section>
+
+    <!-- the google map goes here -->
+    <section id="mapArea">
+      <div id="map"></div>
+    </section>
+
+  </main>
+
+  <!-- jquery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- my code has to load first so initMap exists when google calls it -->
+  <script src="app.js"></script>
+
+  <!-- google maps api -->
+  <script async defer
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBeZZsGvHQDjR56Dda2hnmHS1UwZDLofLc&callback=initMap">
+  </script>
+</body>
+</html>

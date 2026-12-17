@@ -1,0 +1,159 @@
+/* Brian Figueroa - CSUN Map Quiz styles */
+/* blue and white color scheme */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #eef4fb;
+  color: #1b2a41;
+}
+
+header {
+  background-color: #1e4fa3;
+  color: #fff;
+  padding: 15px 30px;
+  border-bottom: 5px solid #0d2b5e;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.byline {
+  margin: 4px 0 0 0;
+  color: #cfe0ff;
+  font-size: 14px;
+}
+
+/* puts the side panel and the map next to each other */
+.wrapper {
+  display: flex;
+  gap: 30px;
+  padding: 25px 30px;
+  align-items: flex-start;
+}
+
+#sidePanel {
+  width: 380px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(30, 79, 163, 0.2);
+}
+
+#sidePanel h2 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+#stats {
+  display: flex;
+  justify-content: space-between;
+  background-color: #0d2b5e;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+/* the question bars */
+.question {
+  background-color: #1e4fa3;
+  color: #fff;
+  text-align: center;
+  padding: 6px;
+  margin-top: 8px;
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+.result {
+  text-align: center;
+  padding: 4px;
+  font-size: 15px;
+  display: none; /* jquery fades these in */
+}
+
+.right {
+  color: #2e8b3a;
+}
+
+.wrong {
+  color: #d22030;
+}
+
+#finalScore {
+  text-align: center;
+  font-size: 34px;
+  font-weight: bold;
+  margin-top: 20px;
+  display: none;
+}
+
+#finalScore .timeLine {
+  font-size: 16px;
+  font-weight: normal;
+  margin-top: 6px;
+}
+
+#finalScore .newBest {
+  font-size: 16px;
+  color: #1e4fa3;
+  margin-top: 6px;
+}
+
+#highScore {
+  margin-top: 20px;
+  padding-top: 10px;
+  border-top: 1px solid #cfdcef;
+  font-size: 14px;
+  color: #555;
+}
+
+#playAgain {
+  display: none;
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  font-size: 16px;
+  background-color: #1e4fa3;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#playAgain:hover {
+  background-color: #0d2b5e;
+}
+
+#mapArea {
+  flex: 1;
+}
+
+#map {
+  width: 650px;
+  height: 650px;
+  border: 4px solid #1e4fa3;
+  border-radius: 6px;
+}
+
+/* little shake when you get one wrong */
+.shake {
+  animation: shake 0.4s;
+}
+
+@keyframes shake {
+  0%   { transform: translateX(0); }
+  20%  { transform: translateX(-10px); }
+  40%  { transform: translateX(10px); }
+  60%  { transform: translateX(-8px); }
+  80%  { transform: translateX(8px); }
+  100% { transform: translateX(0); }
+}
